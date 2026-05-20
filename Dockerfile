@@ -1,5 +1,5 @@
 # Build the app
-FROM --platform=$BUILDPLATFORM golang:1.26.1-trixie AS builder
+FROM --platform=$BUILDPLATFORM golang:1.26.3-trixie AS builder
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION
